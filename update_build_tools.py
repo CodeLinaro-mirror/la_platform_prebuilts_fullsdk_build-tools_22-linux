@@ -146,7 +146,7 @@ try:    # make sure we delete the downloaded ZIP
             subprocess.check_call(['git', 'add', dirEntry[1]])
 
     # modify the source.properties
-    subprocess.check_call(['sed', '-i', 's/Pkg.Revision=22.0.0 rc1/\/\/Pkg.Revision=22.0.0 rc1/',
+    subprocess.check_call(['sed', '-i', 's/Pkg.Revision=/\/\/Pkg.Revision=/',
             'source.properties'])
 
     subprocess.check_call(' '.join(['echo', '-e',
