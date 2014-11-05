@@ -19,7 +19,7 @@ parser.add_argument(
     help='Build server build ID')
 parser.add_argument(
     '--target',
-    default='sdk',
+    default='sdk_phone_x86-sdk',
     help='Download from the specified build server target')
 parser.add_argument(
     '--from-local-dir',
