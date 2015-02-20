@@ -99,8 +99,8 @@ except:
 
 try:    # make sure we delete the downloaded ZIP
     BUILD_TOOLS_DIRS = [
-        ('android-LollipopMR1/lib', 'lib'),
-        ('android-LollipopMR1/renderscript', 'renderscript'),
+        ('android-5.1/lib', 'lib'),
+        ('android-5.1/renderscript', 'renderscript'),
     ]
 
     executableMap = {}
